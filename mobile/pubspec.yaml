@@ -1,0 +1,138 @@
+name: stepeasy_mobile
+description: StepEasy Mobile App - Smart shoe store terminal system for customers
+# StepEasy App Mobile - Sistema inteligente de terminais para lojas de calçados para clientes
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI Components / Componentes de UI
+  cupertino_icons: ^1.0.6
+  material_design_icons_flutter: ^7.0.7296
+  
+  # State Management / Gerenciamento de Estado
+  provider: ^6.1.1
+  riverpod: ^2.4.9
+  flutter_riverpod: ^2.4.9
+  
+  # HTTP Client / Cliente HTTP
+  http: ^1.1.2
+  dio: ^5.4.0
+  
+  # JSON Serialization / Serialização JSON
+  json_annotation: ^4.8.1
+  
+  # Local Storage / Armazenamento Local
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Navigation / Navegação
+  go_router: ^12.1.3
+  
+  # Image Handling / Manipulação de Imagens
+  cached_network_image: ^3.3.0
+  image_picker: ^1.0.4
+  
+  # Animations / Animações
+  lottie: ^2.7.0
+  animations: ^2.0.8
+  
+  # Utils / Utilitários
+  intl: ^0.19.0
+  uuid: ^4.2.1
+  connectivity_plus: ^5.0.2
+  
+  # Notifications / Notificações
+  flutter_local_notifications: ^16.3.0
+  
+  # Device Info / Informações do Dispositivo
+  device_info_plus: ^9.1.1
+  package_info_plus: ^4.2.0
+  
+  # Permissions / Permissões
+  permission_handler: ^11.1.0
+  
+  # QR Code / Código QR
+  qr_code_scanner: ^1.0.1
+  
+  # Charts / Gráficos
+  fl_chart: ^0.66.0
+  
+  # Loading / Carregamento
+  shimmer: ^3.0.0
+  
+  # Toast Messages / Mensagens Toast
+  fluttertoast: ^8.2.4
+  
+  # Pull to Refresh / Puxar para Atualizar
+  pull_to_refresh: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code Generation / Geração de Código
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  hive_generator: ^2.0.1
+  
+  # Linting / Linting
+  flutter_lints: ^3.0.1
+  
+  # Testing / Testes
+  mockito: ^5.4.4
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  # Assets / Recursos
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/fonts/
+
+  # Fonts / Fontes
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+
+  # App Icon / Ícone do App
+  # flutter_icons:
+  #   android: "launcher_icon"
+  #   ios: true
+  #   image_path: "assets/icons/app_icon.png"
+
+  # Splash Screen / Tela de Splash
+  # flutter_native_splash:
+  #   color: "#0ea5e9"
+  #   image: assets/images/splash_logo.png
+  #   android_12:
+  #     image: assets/images/splash_logo.png
+  #     color: "#0ea5e9"
