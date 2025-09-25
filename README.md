@@ -8,7 +8,7 @@ Smart terminal system for shoe stores that allows customers to browse the produc
 
 ## 🎯 Problem
 
-Many customers feel uncomfortable with aggressive sales approaches in shoe stores, avoiding entering establishments or having an uncomfortable shopping experience.
+Many customers feel uncomfortable with sales approaches in shoe stores, avoiding entering establishments or having an uncomfortable shopping experience.
 
 ## 💡 Solution
 
@@ -29,13 +29,13 @@ Self-service terminals where customers can:
 - **React** - Reusable and responsive components
 
 ### Mobile App
-- **Flutter** - Native app for customers
+- **React Native** - Cross-platform mobile app for customers
 
 ## 🚀 Technologies
 
 - **Backend**: Python, FastAPI, SQLAlchemy, Pydantic
 - **Frontend Web**: Next.js, React, TypeScript, Tailwind CSS
-- **Mobile**: Flutter, Dart
+- **Mobile**: React Native, TypeScript
 - **Database**: SQLite (development) / PostgreSQL (production)
 - **Deployment**: Docker, Vercel (frontend)
 
@@ -88,8 +88,9 @@ npm run dev
 ### Mobile App
 ```bash
 cd mobile
-flutter pub get
-flutter run
+npm install
+npm run android  # Para Android
+npm run ios      # Para iOS
 ```
 
 ## 📱 Features
@@ -146,7 +147,7 @@ Sistema inteligente de terminais para lojas de calçados que permite aos cliente
 
 ## 🎯 Problemática
 
-Muitos clientes se sentem incomodados com a abordagem agressiva de vendedores em lojas de calçados, evitando entrar em estabelecimentos ou tendo uma experiência de compra desconfortável.
+Muitos clientes se sentem incomodados com a abordagem de vendedores em lojas de calçados, evitando entrar em estabelecimentos ou tendo uma experiência de compra desconfortável.
 
 ## 💡 Solução
 
@@ -173,7 +174,7 @@ Terminais de autoatendimento onde clientes podem:
 
 - **Backend**: Python, FastAPI, SQLAlchemy, Pydantic
 - **Frontend Web**: Next.js, React, TypeScript, Tailwind CSS
-- **Mobile**: Flutter, Dart
+- **Mobile**: React Native, TypeScript
 - **Database**: SQLite (desenvolvimento) / PostgreSQL (produção)
 - **Deployment**: Docker, Vercel (frontend)
 
@@ -226,8 +227,9 @@ npm run dev
 ### Mobile App
 ```bash
 cd mobile
-flutter pub get
-flutter run
+npm install
+npm run android  # Para Android
+npm run ios      # Para iOS
 ```
 
 ## 📱 Funcionalidades
